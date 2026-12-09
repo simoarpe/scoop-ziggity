@@ -1,5 +1,5 @@
 {
-    "version": "0.74.0",
+    "version": "0.75.0",
     "description": "A fast terminal UI for Git, written in Zig.",
     "homepage": "https://ziggity.dev",
     "license": "MIT",
@@ -12,8 +12,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/simoarpe/ziggity/releases/download/v0.74.0/ziggity-v0.74.0-x86_64-windows-gnu.zip",
-            "hash": "b8a8230c818e05a2f0fe17e542c0face1ab6ec23bef0ea5c2f1843739059af3e"
+            "url": "https://github.com/simoarpe/ziggity/releases/download/v0.75.0/ziggity-v0.75.0-x86_64-windows-gnu.zip",
+            "hash": "59bf485fe6f6e4e7a35617ca255d123cbfb3fd714fc2653d0b4b8d89882c85bc"
         }
     },
     "bin": "ziggity.exe"
